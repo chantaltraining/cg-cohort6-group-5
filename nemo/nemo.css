@@ -1,0 +1,247 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, rgb(247, 161, 1) 0%, #81d4fa 55%, #26c6da 100%);
+}
+
+:root {
+    --primary: #0077B6;
+    --secondary: #00B4D8;
+    --dark-blue: #023E8A;
+    --orange: #FF7B00;
+    --coral: #FF5A36;
+    --aqua: #48CAE4;
+    --seafoam: #90E0EF;
+    --sand: #FFE8B6;
+    --white: #FFFFFF;
+    --text-dark: #023047;
+    --background: #CAF0F8;
+    --card-bg: #FFFFFF;
+    --button: #FF7B00;
+    --button-hover: #E85D04;
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button-link {
+  display: inline-block;       
+  padding: 10px 10px;          
+  background-color: var(--orange);   
+  color: var(--cream);                
+  text-decoration: none;                      
+  border-radius: 5px;         
+  cursor: pointer;             
+}
+
+/* the parent div */
+.game-area {
+  text-align: center;
+  background: var(--seafoam);
+  padding: 32px 40px;
+  border-radius: 24px;
+  border: 4px solid var(--primary);
+  box-shadow: 0 12px 25px rgba(1, 58, 99, 0.25);
+  max-width: 460px;
+  width: 90%;
+}
+
+img {
+  width: 350px;
+  height: 200px;
+}
+
+
+
+/* number of questions */
+.progress-badge {
+  display: inline-block;
+  background: var(--card-bg);
+  color: var(--dark-blue);
+  border: 2px solid var(--aqua);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.question {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+}
+
+/* 3 Answer Options */
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+/* Styling Our Option Buttons(btn) */
+.option-btn {
+  padding: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  color: var(--text-dark);
+  background-color: var(--button);
+  border: 2px solid var(--seafoam);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.option-btn:hover {
+  background-color: var(--button-hover);
+  transform: scale(1.02);
+}
+
+
+.feedback-msg {
+  min-height: 24px;
+  font-weight: bold;
+  margin: 0.5rem 0 1rem;
+  color: var(--secondary);
+}
+
+/* Hint & Next Buttons */
+.hint-btn,
+.next-btn {
+  padding: 12px 24px;
+  font-size: 17px;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.hint-btn {
+  color: var(--card-bg);
+  background-color: #ffca28;
+  border: 3px solid #ef6c00;
+  box-shadow: 0 4px 0 #ef6c00;
+}
+
+.next-btn {
+  background-color: #d585e6;
+  color: #ffffff;
+  border: 3px solid #8c0cbf;
+  box-shadow: 0 4px 0 #8c0cbf;
+}
+
+.hint-btn:active,
+.next-btn:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 #01579b;
+}
+
+/* hid question 2&3 from question 1's page */
+.hidden {
+  display: none;
+}
+
+/* Simba Helper Container - Hidden below screen by default */
+
+/* Bottom-left corner wrapper */
+.hint-character-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  max-width: 240px;
+  z-index: 100;
+  pointer-events: none;
+}
+
+/* Keep this below .hint-character-box so .hidden overrides display: flex */
+.hint-character-box.hidden {
+  display: none;
+}
+
+/* speech */
+/* Bottom-right corner wrapper */
+.hint-character-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  z-index: 100;
+}
+
+.hint-character-box.hidden {
+  display: none;
+}
+
+/* Lion King speech bubble box */
+.speech-bubble {
+  position: relative;
+  max-width: 240px;
+  background-color: var(--background);
+  color: var(--text-dark);
+  border: 3px solid var(--primary);
+  border-radius: 16px;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 1.4;
+  box-shadow: 0 6px 16px rgba(0, 77, 115, 0.25);
+}
+
+/* Pointer tail on the right side under the bubble */
+.speech-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  right: 26px;
+  border-width: 12px 10px 0 10px;
+  border-style: solid;
+  border-color: #00839b transparent transparent transparent;
+
+}
+
+/* Character image styled with Lion King warm borders */
+.hint-character-box img {
+  width: 140px;
+  height: 100px;
+
+}
+
+/* Footer */
+footer {
+    background-color: var(--orange);
+    color: var(--white);
+    font-size: 14px;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    clear: both;
+}

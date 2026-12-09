@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Walt Quizney - Mulan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html" class="button-link">Home</a></li>
+                <li><a href="../main-page/main-page.html" class="button-link">Play Trivia</a></li>
+                <li><a href="../rewards/index.html" class="button-link">Rewards</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="game">
+
+            <div class="movie-picture">
+                <img src="../assets/images/mulanmoviepic.webp" alt="mulanmoviepic">
+            </div>
+
+            <h2>Mulan Trivia</h2>
+
+            <p class="intro">
+                Show your courage and become a trivia champion!
+            </p>
+
+            <!-- Star Counter -->
+            <div class="score">
+                ⭐ Stars: <span id="stars">0</span>
+            </div>
+
+            <!-- Question Number -->
+            <p id="question-number"></p>
+
+            <!-- Timer -->
+            <p id="timer">⏱ Time: 20</p>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question"></h2>
+
+            <div id="answers"></div>
+
+            <p id="feedback"></p>
+
+            <button id="hintBtn">💡 Show Hint</button>
+
+            <div id="hintBox">
+
+                <img id="hintImage" src="" alt="Hint character">
+
+            <div class="speechBubble">
+                <p id="hintText"></p>
+            </div>
+
+            <button id="closeHint">Got it!</button>
+
+            </div>
+
+            <button id="next-button">Next Question</button> 
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Walt Quizney | Be brave and keep learning! 🌸</p>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+
+    <!-- JavaScripte -->
+    <script src="script.js"></script>
+
+</body>
+</html>

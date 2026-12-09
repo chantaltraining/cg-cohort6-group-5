@@ -1,0 +1,291 @@
+:root {
+    --orange: #FF7A00;
+    --teal: #00B8A9;
+    --purple: #6246EA;
+    --yellow: #F9C80E;
+    --pink: #EF476F;
+    --cream: #FFF8ED;
+    --dark: #333333;
+    --blue: #74b9ff;
+    --brown: #a04000;
+    --mulan-red: #C1121F;
+    --coral: #EF476F;
+    --white: #FFFFFF;
+    --light-grey: lightgrey;
+    --burntorange: #a04000;
+    --black: black;
+    --green:  Green;
+    --MutedMauveGrey: #77717c;
+    --emeraldgreen: #00C853;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  /* background: linear-gradient(160deg, #071029 0%, #0A1638 35%, #12265E 65%, #1B337A 85%, #0A1638 100%); */
+  
+  /* color: #f8fafc; */
+}
+
+
+
+/* Navigation */
+header {
+    background-image: url("../../assets/images/waltquizneybanner.png");
+    background-size: cover;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+    height: 250px;
+    padding: 20px 40px;
+
+    display: flex;
+    align-items: center;
+}
+
+nav {
+    position: absolute;
+    top: 35px;
+    right: 50px;
+    display: flex;
+    gap: 40px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--yellow);
+    font-weight: bold;
+}
+
+.button-link {
+  display: inline-block;       
+  padding: 10px 20px;          
+  background-color: var(--orange);   
+  color: var(--cream);                
+  text-decoration: none;      
+  border: none;                
+  border-radius: 5px;         
+  cursor: pointer;             
+  text-align: center;
+}
+
+.button-link:hover {
+  background-color: var(--pink);
+  color: var(--cream);   
+}
+
+/* Main Hub Layout */
+.hub-container {
+  /* max-width: 1180px; */
+  width: 100%;
+  margin: 0 auto;
+  /* padding: 2.5rem 1.5rem 4rem; */
+}
+
+.hub-header {
+  text-align: center;
+  padding: 50px;
+  /* margin-bottom: 40px; */
+  background-color: var(--emeraldgreen);
+}
+
+.hub-header h1 {
+  font-size: 32px;
+  margin: 0 0 8px;
+  color: var(--pink);
+}
+
+.hub-header p {
+  color: var(--dark);
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Film Selection Grid */
+.films-grid {
+  padding: 50px 50px 0 50px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(310px, 1fr));
+  gap: 28px;
+  background-color: var(--cream);
+}
+
+/* Film Cards */
+.film-card {
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  background-color: var(--light-grey);
+  font-size: 14px;
+}
+
+.film-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.5);
+}
+
+/* Progress Bar */
+.play-film-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.2s, transform 0.1s;
+}
+
+.play-film-btn:hover {
+  filter: brightness(1.1);
+}
+
+.play-film-btn:active {
+  transform: scale(0.98);
+}
+
+.progress-track{
+    width: 100%;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 6px 0 14px;
+}
+
+.progress-fill{
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.35 ease;
+    background-color: var(--teal);
+}
+
+/* Character Film Color Themes */
+.theme-frozen .progress-fill, .theme-frozen .play-film-btn {
+  background-color: var(--blue);
+  color: var(--black);
+  font-size: 14px;
+}
+
+.theme-lionking .progress-fill, .theme-lionking .play-film-btn {
+  background-color: var(--burntorange);
+  color: var(--black);
+  font-size: 14px;
+}
+
+.theme-mulan .progress-fill, .theme-mulan .play-film-btn  {
+  background-color: var(--mulan-red);
+  color: var(--black);
+  font-size: 14px;
+}
+
+.theme-moana .progress-fill, .theme-moana .play-film-btn {
+  background-color: var(--teal);
+  color: var(--black);
+  font-size: 14px;
+}
+
+.theme-nemo .progress-fill, .theme-nemo .play-film-btn {
+  background-color: var(--orange);
+  color: var(--black);
+  font-size: 14px;
+}
+
+.theme-ariel .progress-fill, .theme-ariel .play-film-btn {
+  background-color: var(--coral);
+  color: var(--black);
+  font-size: 14px;
+}
+
+.films-grid .film-card:nth-child(1) h2{
+  color: var(--blue);
+}
+
+.films-grid .film-card:nth-child(2) h2{
+  color: var(--burntorange);
+}
+
+.films-grid .film-card:nth-child(3) h2{
+  color: var(--mulan-red);
+}
+
+.films-grid .film-card:nth-child(4) h2{
+  color: var(--teal);
+}
+
+.films-grid .film-card:nth-child(5) h2{
+  color: var(--orange);
+}
+
+.films-grid .film-card:nth-child(6) h2{
+  color: var(--coral);
+}
+
+img {
+    width: 400px;
+    height: 200px;
+    margin-bottom: 5px;
+    object-fit: cover;
+}
+
+.films-grid p {
+  margin-bottom: 25px;
+  padding-top: 10px;
+  color: var(--dark);
+}
+
+button {
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--MutedMauveGrey);
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+    color: var(--white);
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .films-grid  {
+        flex-direction: column;
+        text-align: center;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .hero-image {
+        width: 200px;
+        height: 200px;
+    }
+}

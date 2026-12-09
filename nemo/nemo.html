@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finding Nemo</title>
+
+    <link rel="stylesheet" href="nemo.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html" class="button-link">Home</a></li>
+                <li><a href="../main-page/main-page.html" class="button-link">Play Trivia</a></li>
+                <li><a href="../rewards/index.html" class="button-link">Rewards</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="game-area">
+        <div class="progress-badge">Question 1 of 3</div>
+        <p>Finding Nemo</p>
+
+        <!-- Question 1 -->
+         <div class="question-card" data-question="0" data-hint="We are named after the funny people at the circus!" data-audio="../assets/audio/Nemo1hnt.mp3">
+            <img src="../assets/images/nemo&dad.jpg" height="100px" alt="nemo and marlin">
+            <p class="question">What kind of fish are Nemo and his dad Marlin?</p>
+
+            <div class="options-container">
+                <button class="option-btn" type="button" data-answer="correct">Clownfish</button>
+                <button class="option-btn" type="button" data-answer="wrong">Angelfish</button>
+                <button class="option-btn" type="button" data-answer="wrong">Goldfish</button>
+            </div>
+
+         </div>
+
+         <!-- Question 2 -->
+        <div class="question-card hidden" data-question="1" data-hint="She has bright blue scales, a yellow tail, and sometimes forgets things right away!" data-audio="../assets/audio/Nemo2hnt.mp3">
+          <img src="../assets/images/dory.jpg" alt="nemo and dory">
+            <p class="question">What is the name of the friendly blue tang fish who helps Marlin search for Nemo?</p>
+
+            <div class="options-container">
+                <button class="option-btn" type="button" data-answer="wrong">Pearl</button>
+                <button class="option-btn" type="button" data-answer="correct">Dory</button>
+                <button class="option-btn" type="button" data-answer="wrong">Grill</button>
+            </div>
+        </div>
+
+    <!-- Question 3 -->
+        <div class="question-card hidden" data-question="2" data-hint="It's inside an office overlooking Sydney Harbour with a big window and bubbles!" data-audio="../assets/audio/Nemo3hnt.mp3">
+            <img src="../assets/images/dentist.jpg" alt="simba and timon">
+          <p class="question">Where does Nemo end up after being taken by the scuba divers?</p>
+
+            <div class="options-container">
+                <button class="option-btn" type="button" data-answer="wrong">A whale's tummy</button>
+                <button class="option-btn" type="button" data-answer="wrong">A submarine</button>
+                <button class="option-btn" type="button" data-answer="correct">A dentist's fish tank in Sydney</button>
+            </div>
+        </div>
+
+    <p id="feedback-msg" class="feed-back" class="feedback-msg"></p>
+
+    <!-- controls -->
+     <div class="controls">
+        <button class="hint-btn" type="button">💡 Ask Nemo for a Hint!</button>
+        <button class="next-btn" id="next-btn" type="button">Next Question →</button>
+     </div>
+
+
+    </div>
+
+     <div id="hint-character-box" class="hint-character-box hidden">
+        <div id="speech-bubble" class="speech-bubble"></div>
+        <img class="corner-ellipse" id="hint-character-img" src="../assets/images/nemo_main_page.png" alt="Hint character">
+     </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Walt Quizney | Movie Magic & Trivia Fun! 🍿</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="nemo.js"></script>
+    
+</body>
+</html>
