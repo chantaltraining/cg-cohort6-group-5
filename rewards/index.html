@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Rewards | Waltz Quizney</title>
+  
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+      <nav>
+          <ul>
+              <li><a href="../index.html" class="button-link" target="_blank">Home</a></li>
+              <li><a href="../main-page/main-page.html" class="button-link" target="_blank">Play Trivia</a></li>
+          </ul>
+      </nav>
+  </header>
+
+<main class="page-wrap rewards-wrap">
+  <div class="page-heading">
+<p class="eyebrow">YOUR MAGICAL MILESTONE</p>
+<h1> The Royal Climb</h1>
+<p>Every correct answer earns 10 points. Watch your crown rise as your stars add up!</p>
+</div>
+  
+<section class="reward-card">
+<div class="score-pill large">
+⭐ Points: <strong id="score">0</strong>
+</div>
+<div class="progress-track">
+<div id="progressBar"></div>
+</div>
+
+<p id="progressText" class="progress-copy">0% to the castle!
+</p>
+
+<div class="journey">
+<div class="castle">🏰</div>
+<div class="ladder"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div id="crown">👑</div>
+<div class="grass"></div>
+<div class="cloud cloud-one">☁️</div>
+<div class="cloud cloud-two">☁️</div>
+</div>
+    
+<h2 id="message">
+ Answer trivia questions to begin your royal climb!</h2>
+    
+<div class="reward-actions">
+<button class="btn btn-secondary" id="refreshRewards" type="button">Refresh points</button>
+<button class="btn btn-reset" id="resetRewards" type="button">Reset points</button>
+</div>
+</section>
+
+</main>
+
+  <footer>
+      <p>© 2026 Walt Quizney | Movie Magic & Trivia Fun! 🍿</p>
+  </footer>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+<!--Java-script-->
+<script src="script.js"></script>
+</body></html>
