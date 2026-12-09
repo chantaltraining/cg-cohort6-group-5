@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lion KIng</title>
+
+    <link rel="stylesheet" href="lion-king.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html" class="button-link">Home</a></li>
+                <li><a href="../main-page/main-page.html" class="button-link">Play Trivia</a></li>
+                <li><a href="../rewards/index.html" class="button-link">Rewards</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="game-area">
+        <div class="progress-badge">Question 1 of 3</div>
+        <p>The Lion King</p>
+
+        <!-- Question 1 -->
+         <div class="question-card" data-question="0" data-hint="Its the happy motto from The Lion King that tells you to take things easy" data-audio="../assets/audio/LK1hnt.mp3">
+            <img src="../assets/images/lionking.jpg" alt="The Lion King">
+            <p class="question">What does "Hakuna Matata" mean?</p>
+
+            <div class="options-container">
+                <button class="option-btn" type="button" data-answer="correct">No Worries</button>
+                <button class="option-btn" type="button" data-answer="wrong">Be Brave</button>
+                <button class="option-btn" type="button" data-answer="wrong">Follow the stars</button>
+            </div>
+
+         </div>
+
+         <!-- Question 2 -->
+        <div class="question-card hidden" data-question="1" data-hint="Zazu is a hornbill bird and Scar is my uncle. My wise baboon friend carries a wooden staff!" data-audio="../assets/audio/LK2hnt.mp3">
+          <img src="../assets/images/rafiki.jpg" alt="simon and rafiki">
+            <p class="question">Who is Simba's wise mandrill advisor?</p>
+
+            <div class="options-container">
+                <button class="option-btn" type="button" data-answer="wrong">Zazu</button>
+                <button class="option-btn" type="button" data-answer="correct">Rafiki</button>
+                <button class="option-btn" type="button" data-answer="wrong">Scar</button>
+            </div>
+        </div>
+
+    <!-- Question 3 -->
+        <div class="question-card hidden" data-question="2" data-hint="Pumbaa is the warthog! Timon is small, stands on two legs, and loves eating insects!" data-audio="../assets/audio/LK3hnt.mp3">
+            <img src="../assets/images/simbaandtimon.jpg" alt="simba and timon">
+          <p class="question">What kind of animal is Timon?</p>
+
+            <div class="options-container">
+                <button class="option-btn" type="button" data-answer="wrong">Warthog</button>
+                <button class="option-btn" type="button" data-answer="wrong">Hornbill</button>
+                <button class="option-btn" type="button" data-answer="correct">Meerkat</button>
+            </div>
+        </div>
+
+    <p id="feedback-msg" class="feed-back" class="feedback-msg"></p>
+
+    <!-- controls -->
+     <div class="controls">
+        <button class="hint-btn" id="hint-btn" type="button">💡 Ask Simba for a Hint!</button>
+        <button class="next-btn" id="next-btn" type="button">Next Question →</button>
+     </div>
+    </div>
+    
+    <!-- Speech Bubble -->
+    <div id="hint-character-box" class="hint-character-box hidden">
+  <div id="speech-bubble" class="speech-bubble"></div>
+  <img class="corner-ellipse" id="hint-character-img" src="../assets/images/simba_main_page.png" alt="Hint character">
+</div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Walt Quizney | Movie Magic & Trivia Fun! 🍿</p>
+    </footer>
+    
+    <!-- JavaScript-->
+    <script src="lion-king.js"></script>
+
+</body>
+</html>

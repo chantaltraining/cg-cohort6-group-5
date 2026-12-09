@@ -1,0 +1,189 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --orange: #FF7B00;
+    --blue: #4361EE;
+    --purple: #9B5DE5;
+    --yellow: #FFB703;
+    --pink: #FF4D6D;
+    --cream: #FFF8ED;
+    --dark: #333333;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--dark);
+}
+
+/* Navigation */
+
+header {
+    background-image: url("../assets/images/waltquizneybanner.png");
+    background-size: cover;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+    height: 250px;
+    padding: 20px 40px;
+
+    display: flex;
+    align-items: center;
+}
+
+nav {
+    position: absolute;
+    top: 35px;
+    right: 50px;
+    display: flex;
+    gap: 40px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--yellow);
+    font-weight: bold;
+}
+
+.button-link {
+  display: inline-block;       
+  padding: 10px 20px;          
+  background-color: var(--yellow);   
+  color: var(--cream);                
+  text-decoration: none;      
+  border: none;                
+  border-radius: 5px;         
+  cursor: pointer;             
+  text-align: center;
+}
+
+.button-link:hover {
+  background-color: var(--pink);
+  color: var(--cream);   
+}
+
+/* Hero */
+
+.hero {
+    background-color: var(--blue);
+    color: var(--cream);
+    padding: 90px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.welcome {
+    color: var(--yellow);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.welcome) {
+    line-height: 1.7;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: var(--yellow);
+    color: var(--dark);
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-button:hover {
+    background-color: var(--orange);
+    color: white;
+}
+
+/* Hero Image */
+
+.hero-image {
+    background-color: var(--teal);
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    box-shadow: 10px 10px 0 var(--yellow);
+}
+
+/* Welcome Section */
+
+.welcome-section {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: var(--pink);
+}
+
+.welcome-section h2 {
+    color: var(--cream);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.welcome-section p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--purple);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .hero-image {
+        width: 200px;
+        height: 200px;
+    }
+}

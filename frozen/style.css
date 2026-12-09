@@ -1,0 +1,371 @@
+/* WALTZ QUIZNEY */
+
+:root {
+    --orange: #ff9f43;
+    --blue: #74b9ff;
+    --yellow: #ffe066;
+    --red: #ff7675;
+    --purple: #a29bfe;
+    --background: #fff8ec;
+    --dark: #333;
+    --white: #ffffff;
+    --iceblue: #8ccfea;
+    --frozensky: #bbe3f2;
+    --oceanblue: #5b9fc4;
+    --snow: #e8f7fc;
+    --lavender: #c9c5e8;
+    --deepblue: #315b80;
+    --text: #29465b;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--snow);
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 40px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button-link {
+  display: inline-block;       
+  padding: 10px 10px;          
+  background-color: var(--oceanblue);   
+  color: var(--white);                
+  text-decoration: none;                      
+  border-radius: 5px;         
+  cursor: pointer;             
+}
+
+.button-link:hover {
+  background-color: var(--lavender);
+  color: var(--deepblue);   
+}
+
+/* MAIN SECTION */
+
+.quiz-section {
+    padding: 25px;
+    text-align: center;
+}
+
+.quiz-section h2 {
+    color: var(--orange);
+}
+
+/* CARD GRID */
+
+#quiz-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+
+/* ARTICLE CARDS */
+
+.quiz-card {
+    background-color: var(--white);
+    border: 4px solid var(--purple);
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 15px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s;
+}
+
+.quiz-card:hover {
+    transform: translateY(-5px);
+}
+
+/* CARD IMAGES */
+
+.quiz-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* CARD HEADINGS */
+
+.quiz-card h3 {
+    color: #6c5ce7;
+    margin: 15px 0;
+}
+
+/* TIMER */
+
+.timer {
+    background-color: var(--yellow);
+    color: var(--dark);
+    padding: 10px;
+    border-radius: 12px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.timer.danger {
+    background-color: var(--red);
+    color: white;
+}
+
+/* QUESTIONS */
+
+.question {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* ANSWER BUTTONS */
+
+.answers {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.answer-button {
+    padding: 12px;
+    border: 2px solid var(--blue);
+    border-radius: 12px;
+    background-color: var(--blue);
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.answer-button:hover {
+    background-color: var(--yellow);
+}
+
+.answer-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.answer-button.correct {
+    background-color: #55efc4;
+    border-color: #00b894;
+}
+
+.answer-button.wrong {
+    background-color: var(--red);
+    border-color: #d63031;
+}
+
+
+/* HINT BUTTON */
+.hint-button {
+    background: var(--yellow);
+    color: #333;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 15px;
+    transition: 0.3s;
+}
+
+.hint-button:hover {
+    transform: scale(1.05);
+}
+
+/* HINT POPUP */
+.hint-popup {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px auto;
+    max-width: 400px;
+    animation: popUp 0.5s ease;
+}
+
+/* SHOW POPUP */
+.hint-popup.show {
+    display: flex;
+}
+
+/* CHARACTER IMAGE */
+.hint-character {
+    width: 105px;
+    height: 120px;
+    object-fit: contain;
+    animation: characterBounce 1s infinite alternate;
+}
+
+/* SPEECH BUBBLE */
+.speech-bubble {
+    position: relative;
+    background: white;
+    border: 3px solid var(--purple);
+    border-radius: 22px;
+    padding: 15px;
+    max-width: 240px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.12);
+}
+
+/* SPEECH BUBBLE POINTER */
+.speech-bubble::before {
+    content: "";
+    position: absolute;
+    left: -13px;
+    top: 35px;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-right: 13px solid var(--purple);
+}
+
+.bubble-title {
+    color: var(--purple);
+    font-weight: bold;
+    display: block;
+    margin-bottom: 7px;
+}
+
+.speech-bubble p {
+    margin: 0;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* FEEDBACK */
+
+.feedback {
+    margin-top: 15px;
+    font-weight: bold;
+    min-height: 40px;
+}
+
+/* NAVIGATION BUTTONS */
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 20px;
+}
+
+.nav-button {
+    padding: 14px 22px;
+    border-radius: 15px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--dark);
+}
+
+.main-button {
+    background-color: var(--blue);
+}
+
+.play-button {
+    background-color: var(--orange);
+}
+
+.reward-button {
+    background-color: var(--yellow);
+}
+
+.nav-button:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--purple);
+    color: var(--white);
+    font-size: 14px;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    margin-top: 10px;
+    clear: both;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    #quiz-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    #quiz-container {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-card img {
+        height: 250px;
+    }
+}
+
+/* ANIMATIONS */
+@keyframes popUp {
+    from {
+        opacity: 0;
+        transform: scale(0.6) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes characterBounce {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-8px);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 480px) {
+    .hint-popup {
+        gap: 5px;
+    }
+
+    .hint-character {
+        width: 80px;
+        height: 100px;
+    }
+
+    .speech-bubble {
+        max-width: 200px;
+        padding: 12px;
+    }
+}
